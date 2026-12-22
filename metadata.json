@@ -1,0 +1,6 @@
+{
+  "name": "Vybora",
+  "description": "Your World. Your Vibe. Your Community. A modern social platform with feed, stories, reels, explore, messaging, notifications, and profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
